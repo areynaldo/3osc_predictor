@@ -8,4 +8,4 @@ emcc -O3 -ffast-math "$here/dsp.c" -o "$1/dsp.js" \
   -sMODULARIZE -sEXPORT_ES6 -sENVIRONMENT=web,node -sALLOW_MEMORY_GROWTH \
   -sEXPORTED_FUNCTIONS=_malloc,_free -sEXPORTED_RUNTIME_METHODS=HEAPF32,HEAPF64
 "${PYTHON:-python}" "$here/export.py" "$1/model.onnx"
-cp "$here/index.html" "$here/synth.js" "$1/"
+cp "$here/app.js" "$here/synth.js" "$1/"   # the page itself is part of the website
